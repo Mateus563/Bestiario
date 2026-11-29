@@ -96,31 +96,31 @@ export default function Bestiario() {
 
     return (
         <SafeAreaView style={styles.tela} edges={["bottom"]}>
-            <Stack.Screen options={{ title: "Minhas bestas" }} />
+            <Stack.Screen options={{ title: "Minhas criaturas" }} />
 
             <TextInput
                 style={styles.campo}
                 value={nome}
                 onChangeText={setNome}
-                placeholder="Nome da Besta"
+                placeholder="Nome da Criatura"
             />
             <TextInput
                 style={styles.campo}
                 value={habitat}
                 onChangeText={setHabitat}
-                placeholder="Habitat"
+                placeholder="Habitat da Criatura"
             />
             <TextInput
                 style={styles.campo}
                 value={perigo}
                 onChangeText={setPerigo}
-                placeholder="Nível de Perigo"
+                placeholder="Nível de Perigo de 1 a 5"
             />
             <TextInput
                 style={styles.campo}
                 value={poder}
                 onChangeText={setPoder}
-                placeholder="Poder da Besta"
+                placeholder="Poder da Criatura"
             />
 
             <Button title="💾" onPress={salvarBestiario} />
@@ -164,7 +164,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         gap: 10,
         marginTop: 8,
-        marginBottom: 20,
+        marginBottom: 20 ,
 
     },
 
