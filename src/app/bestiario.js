@@ -1,8 +1,7 @@
-import { StatusBar } from "expo-status-bar";
 import { useEffect, useState } from "react";
-import { StyleSheet, Text, View, Button, Pressable, FlatList, TextInput, Alert } from "react-native";
+import { StyleSheet, Text, View, Button, FlatList, TextInput, Alert } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Link, Stack } from "expo-router";
+import { Stack } from "expo-router";
 
 
 
