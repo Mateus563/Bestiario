@@ -67,7 +67,7 @@ export default function Bestiario() {
         }
         setNome("");
         setHabitat("");
-        setPerigo("");
+        setPerigo(0);
         setPoder("");
 
         buscarBestiario();
